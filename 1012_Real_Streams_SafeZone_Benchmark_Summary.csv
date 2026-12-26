@@ -1,0 +1,6 @@
+Scope,Name,Streams,Real_Episodes,Unseen_Normal_Hours,Raw_6of6_Pass,SafeGate_6of6_Pass,Enterprise_v24_6of6_Pass,Enterprise_v25_6of6_Pass,Raw_FPR_Pct,SafeGate_FPR_Pct,Enterprise_v25_FPR_Pct,Raw_Toggles_Hr,SafeGate_Toggles_Hr,Enterprise_v25_Toggles_Hr,Raw_ZeroFlood,SafeGate_ZeroFlood,Enterprise_v24_ZeroFlood,Enterprise_v25_ZeroFlood
+AXIS,A. OT/ICS,85,673,25662.44,1,0,17,21,51.49,55.92,6.1,40.28,5.84,6.43,59,85,85,85
+AXIS,B. Network/Botnet,190,7483,640.74,5,37,71,70,25.41,22.84,13.75,43.19,1.75,4.19,125,190,190,188
+AXIS,C. Cloud/Server/AIOps,551,4052,319939.95,147,67,259,320,17.16,17.92,2.68,19.84,0.18,0.35,503,550,551,551
+AXIS,D. Physical/Sensor/Bio,186,41712,465080.08,14,17,38,31,12.82,12.5,5.52,3.41,0.6,0.85,172,186,186,186
+GRAND_TOTAL,ALL_1012_REAL_CHRONOLOGICAL_STREAMS,1012,53920,811323.21,167,121,385,442,20.8,21.04,5.57,22.92,1.03,1.67,859,1011,1012,1010
