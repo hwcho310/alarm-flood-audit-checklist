@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
-audit_report.html
-audit_report.md
-.DS_Store
