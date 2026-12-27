@@ -1,5 +1,8 @@
 # Alarm-Flood & Zero-Leakage Pre-Deployment Checklist (C1–C6)
 
+> **Get the runnable kit ($15):** [Alarm-Flood Audit Kit on Gumroad](https://hwcho.gumroad.com/l/alarm-flood-audit-kit) — drop in your score CSV, get a C1-C6 Go/No-Go report in under 10 seconds. Cyber/AIOps edition (1,012 streams): [cyber-aiops-alarm-flood-audit-kit](https://hwcho.gumroad.com/l/cyber-aiops-alarm-flood-audit-kit).
+
+
 Why does an anomaly detector with **0.95+ AUROC** on paper still get silenced on the plant floor?
 
 Because ranking metrics do not measure **alarm floods**, **chattering**, **false-positive burden on unseen normal segments**, or **Process Safety Time (PST) margin**.
